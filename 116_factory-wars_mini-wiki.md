@@ -24,6 +24,7 @@
 - 2026-11-15: stijl 4A + speelfiguur + kaartzoom overgezet uit `design/index.html`, ongetest.
 
 ## Beslissingen
+- Repo openbaar (uitzondering op 'altijd privé', op verzoek 2026-11-15) + GitHub Pages: https://papimo.github.io/116_factory-wars/ — vóór elke push controleren op persoonlijke gegevens.
 - Focus verdedigen + automatiseren, geen megafabriek. Hoofdmodus = belegerde vesting + voorposten uitbreiden (RTS); roguelite-runs later als extra modus.
 - Stijl: rauw industrieel top-down (gedempte aardtinten, oranje accent), route B = Canvas-sprites (licht, geen 3D).
 - Bouwen alleen binnen bereik van kern (14) / voorpost (10). Winnen = alle nesten weg; verliezen = kern weg.
